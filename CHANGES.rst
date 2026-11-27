@@ -1,7 +1,7 @@
 Changelog
 =========
 
-4.0.0 (unreleased)
+4.0.0 (2026-11-27)
 ------------------
 
 - Breaking: Plone 6.2 only support. 
