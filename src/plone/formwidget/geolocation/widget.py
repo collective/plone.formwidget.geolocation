@@ -123,8 +123,13 @@ class GeolocationWidget(TextWidget):
             # set the initial lat/lng tuple here
             self.value = (None, None)
             if self.mode == "input":
-                # fallback to ("0", "0") for input mode to show the map and the marker
-                self.coordinates = ("0", "0")
+                # show the map and the marker on the default location, or on
+                # ("0", "0") if there is none. The input fields stay empty: the
+                # location is only stored if the editor moves the marker.
+                self.coordinates = (
+                    getrec("geolocation.default_latitude") or "0",
+                    getrec("geolocation.default_longitude") or "0",
+                )
 
 
 @implementer(IFieldWidget)
