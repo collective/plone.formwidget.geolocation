@@ -4,7 +4,11 @@ Changelog
 4.0.1 (unreleased)
 ------------------
 
-- Nothing changed yet.
+- Center the map and place the marker on the default location when adding a
+  content, also when ``use_default_geolocation_as_value`` is off. Since 3.0.5
+  they were placed on 0, 0. The input fields stay empty: a location is only
+  stored if the editor moves the marker or searches an address.
+  [thomlamb]
 
 
 4.0.0 (2026-11-27)
