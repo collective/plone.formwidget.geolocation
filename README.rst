@@ -1,11 +1,9 @@
+.. image:: https://github.com/collective/plone.formwidget.geolocation/actions/workflows/meta.yml/badge.svg?branch=master
+    :target: https://github.com/collective/plone.formwidget.geolocation/actions/workflows/meta.yml
+
 ============================
 Geolocation field and widget
 ============================
-
-.. image:: https://github.com/collective/plone.formwidget.geolocation/actions/workflows/plone-package-test.yml/badge.svg
-    :target: https://github.com/collective/plone.formwidget.geolocation/actions/workflows/plone-package-test.yml
-    :alt: CI Status
-
 
 This package provides a z3c.form field and a widget implementing `LeafletJS <https://leafletjs.com/>`_
 from `pat-leaflet` to define Latitude / Longitude information.
