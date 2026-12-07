@@ -1,7 +1,7 @@
 Changelog
 =========
 
-4.0.1 (unreleased)
+4.0.1 (2026-12-07)
 ------------------
 
 - Center the map and place the marker on the default location when adding a
