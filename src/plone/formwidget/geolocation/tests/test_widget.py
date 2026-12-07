@@ -114,6 +114,18 @@ class TestWidget(unittest.TestCase):
         set_registry_record("geolocation.use_default_geolocation_as_value", False)
         widget.update()
         self.assertEqual(widget.value, (None, None))
+        # the default location still centers the map and places the marker
+        self.assertEqual(widget.coordinates, (70.0, 7.0))
+        config = json.loads(widget.map_configuration)
+        self.assertEqual((config["latitude"], config["longitude"]), (70.0, 7.0))
+        feature = json.loads(widget.data_geojson)["features"][0]
+        self.assertEqual(feature["geometry"]["coordinates"], [7.0, 70.0])
+
+        # in display mode, a content without geolocation shows no map
+        widget.mode = "display"
+        widget.update()
+        self.assertEqual(widget.value, (None, None))
+        self.assertIsNone(widget.data_geojson)
 
     def test_render(self):
         widget = GeolocationWidget(self.request)
